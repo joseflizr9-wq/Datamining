@@ -1,10 +1,5 @@
 """
-Master: MSMP+ and the Alternative variant in ONE file - the code behind all reported results and figures.
-
-Self-contained copy of what the project modules do for these two variants (paths.py, lsh.py, msmp_plus.py,
-qgram_key_matching.py, msm_features.py, msm_title.py, clustering.py, pipeline_evaluation.py). The modules
-remain the code that is actually used; this file leaves out everything the two variants do not need
-(learned key matching, token values, the other variants, the k and fixed-tuning experiments, figures).
+Master: MSMP+ and the Alternative variant.
 
 Pipeline per bootstrap and per LSH setting r (and r = "all pairs" = no LSH):
   1  cleaning      MSMP+: inch / hz spellings unified, lowercase.  Alternative (titles): also shop names and
@@ -19,11 +14,10 @@ Pipeline per bootstrap and per LSH setting r (and r = "all pairs" = no LSH):
   5  hSim          published formula (identical).
   6  clustering    single linkage up to epsilon; same shop, different brand and non-candidate = infinity.
   7  tuning        gamma, alpha, mu, epsilon jointly by train clustering F1; evaluated on test.
-Split: product-level bootstrap stratified by duplicate / non-duplicate product (our reading of MSM).
+Split: product-level bootstrap stratified by duplicate / non-duplicate product.
 
-Usage:  python Master.py        (5 bootstraps in parallel, about 25 minutes)
+Usage:  python Master.py        (5 bootstraps in parallel)
 Output: results/master_results.csv and a printed table of test F1 per r.
-        main.py runs this file and then draws all figures and the area-under-the-curve numbers.
 """
 import json
 import random
