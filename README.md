@@ -1,4 +1,3 @@
-# Datamining
 # Pre-selecting harder: a variation of MSMP+
 
 Duplicate detection of TV offers across web shops (`TVs-all-merged.json`: 1,624 offers, 4 shops,
@@ -27,8 +26,8 @@ Requires Python 3 with `numpy`, `pandas` and `matplotlib`.
 | `scripts/Master.py` | **All code behind the reported results**, in one file: data, brands, cleaning, both LSHs, MSM features, title similarity, hSim, clustering, bootstrap split, tuning, evaluation. Writes `results/master_results.csv`. |
 | `scripts/main.py` | Runs `Master.py`, then the figure scripts below. |
 | `scripts/paper_cutouts.py` | Paper figures (`figures/paper_fig1_pc_pq`, `paper_fig2_f1`, PDF copies in `paper/figures/`) and area under the curve (`results/auc.csv`). |
-| `scripts/plot_paper_figures.py` | MSMP+ paper's Figs. 2-5 for both methods (`figures/paper_figures_msmp_vs_ours.png`). |
-| `scripts/plot_variant2_f1.py`, `plot_variant2_f1_star.py` | Test F1 and F1* against the fraction of comparisons. |
+| `scripts/plot_paper_figures.py` | MSMP+ paper's Figs. 2-5 for both methods (`figures/paper_figures_msmp_vs_variant.png`). |
+| `scripts/plot_variant_f1.py`, `plot_variant_f1_star.py` | Test F1 and F1* against the fraction of comparisons. |
 | `paper/paper.tex` | The paper (Springer LNCS, `llncs.cls` included). |
 
 The other scripts (`pipeline_evaluation.py` with `lsh.py`, `msmp_plus.py`, `msm_features.py`,
